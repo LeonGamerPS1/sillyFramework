@@ -1,0 +1,6 @@
+-cp src
+
+
+--library sillyframework
+--cpp bin/cpp
+--main Main

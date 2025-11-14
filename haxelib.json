@@ -1,0 +1,14 @@
+{
+    "name": "sillyframework",
+    "url": "https://github.com/yourusername/sillyframework",
+    "license": "MIT",
+    "tags": ["2d", "game", "framework", "haxe"],
+    "description": "A simple and silly 2D game framework for Haxe, currently in early development.",
+    "version": "0.0.1",
+    "releasenote": "Early development version, not a stable release.",
+    "classPath": "src",
+    "contributors": ["494kd","devkd94"],
+    "dependencies": {"raylib-hx":""}
+  
+
+}
